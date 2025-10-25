@@ -87,8 +87,6 @@ function TopNav({ route, setRoute }) {
     { key: ROUTES.services, label: "Services" },
     { key: ROUTES.contact, label: "Contact" },
   ];
-
-  <div className="p-6 bg-purple-200 text-purple-900 rounded-xl">Tailwind OK</div>
   
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
